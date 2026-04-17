@@ -1,8 +1,81 @@
-# Getting Started with Create React App
+# 🎨 Portfolio React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um portfólio pessoal moderno desenvolvido com React, apresentando projetos, habilidades e informações profissionais.
 
-## Available Scripts
+## ✨ Características
+
+- ⚛️ **React Components**: Estrutura modular com componentes reutilizáveis
+- 📱 **Responsive Design**: Design adaptável para todos os dispositivos
+- 🎯 **Renderização Dinâmica**: Dados de projetos renderizados dinamicamente
+- 🚀 **Performance**: Otimizado e pronto para produção
+- 🎨 **Estilo Limpo**: CSS moderno e bem organizado
+
+## 📦 Componentes
+
+- **Header**: Navegação principal
+- **About**: Seção sobre mim
+- **Projects**: Exibição dinâmica de projetos
+- **Skills**: Lista de habilidades
+- **Footer**: Rodapé com informações
+
+## 🛠️ Tecnologias
+
+- React 18
+- CSS3
+- JavaScript (ES6+)
+
+## 🚀 Como Usar
+
+### Instalação
+
+```bash
+npm install
+```
+
+### Desenvolvimento
+
+```bash
+npm start
+```
+
+Abre [http://localhost:3000](http://localhost:3000) para visualizar no navegador.
+
+### Build para Produção
+
+```bash
+npm run build
+```
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── About.jsx
+│   ├── Projects.jsx
+│   ├── Skills.jsx
+│   └── Footer.jsx
+├── styles/
+│   ├── Header.css
+│   ├── About.css
+│   ├── Projects.css
+│   ├── Skills.css
+│   └── Footer.css
+├── App.js
+└── index.js
+```
+
+## 👨💻 Autor
+
+**Victor Sousa**
+- Estudante de Sistemas para Internet - UESPI
+- GitHub: [@vict0r213](https://github.com/vict0r213)
+
+## 📄 Licença
+
+Este projeto está sob licença MIT.
+
 
 In the project directory, you can run:
 
