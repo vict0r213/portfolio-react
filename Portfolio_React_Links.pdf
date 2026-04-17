@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdf xmlns="http://www.w3.org/1999/xhtml">
+<document>
+<page>
+<h1>Portfólio React - Links do Projeto</h1>
+
+<section>
+<h2>📋 Informações do Projeto</h2>
+
+<p><strong>Nome do Projeto:</strong> Portfolio React</p>
+<p><strong>Autor:</strong> Victor Sousa</p>
+<p><strong>Data de Criação:</strong> 17 de abril de 2026</p>
+
+</section>
+
+<section>
+<h2>🔗 Links Importantes</h2>
+
+<h3>1. Repositório GitHub (Público)</h3>
+<p><strong>URL:</strong> https://github.com/vict0r213/portfolio-react</p>
+<p><strong>Descrição:</strong> Repositório contendo todo o código-fonte do projeto React com componentes organizados e documentação completa.</p>
+
+<h3>2. Projeto Publicado na Vercel</h3>
+<p><strong>URL:</strong> https://portfolio-react-seven-weld.vercel.app/</p>
+<p><strong>Descrição:</strong> Site do portfólio publicado e hospedado na Vercel, pronto para visualização.</p>
+
+</section>
+
+<section>
+<h2>✨ Características do Projeto</h2>
+
+<ul>
+<li>⚛️ Desenvolvido em React 18</li>
+<li>🎨 Componentes reutilizáveis e bem estruturados</li>
+<li>📱 Design responsivo para todos os dispositivos</li>
+<li>🎯 Renderização dinâmica de projetos e habilidades</li>
+<li>🚀 Publicado e otimizado para produção</li>
+</ul>
+
+</section>
+
+<section>
+<h2>📦 Componentes Implementados</h2>
+
+<ul>
+<li><strong>Header:</strong> Navegação principal com links</li>
+<li><strong>About:</strong> Seção "Sobre Mim" com informações profissionais</li>
+<li><strong>Projects:</strong> Exibição dinâmica de projetos</li>
+<li><strong>Skills:</strong> Lista de habilidades técnicas</li>
+<li><strong>Footer:</strong> Rodapé com informações</li>
+</ul>
+
+</section>
+
+<section>
+<h2>🛠️ Tecnologias Utilizadas</h2>
+
+<ul>
+<li>React 18</li>
+<li>JavaScript (ES6+)</li>
+<li>CSS3 (Responsive Design)</li>
+<li>GitHub para versionamento</li>
+<li>Vercel para hospedagem</li>
+</ul>
+
+</section>
+
+</page>
+</document>
+</pdf>
