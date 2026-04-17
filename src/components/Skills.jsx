@@ -8,7 +8,6 @@ function Skills() {
     "JavaScript",
     "React",
     "Git",
-    "PHP",
     "MySQL",
     "Responsividade",
     "UI/UX Design"
